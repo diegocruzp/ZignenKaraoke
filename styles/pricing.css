@@ -27,8 +27,11 @@
 
     }
 
-    .btn {
-        width: 100%;
+    #pricing .card .btn {
+        width: fit-content;
+        margin-inline: auto;
+        display: flex;
+        justify-content: center;
     }
 
     & .separator {
